@@ -1,4 +1,4 @@
-# 🎬 CineMatch — Movie Recommendation System Using FastAPI
+#  CineMatch — Movie Recommendation System Using FastAPI
 
 CineMatch is a machine-learning-based movie recommendation system that recommends movies similar to a user's selected movie.
 
@@ -8,31 +8,31 @@ The trained recommendation components are served through a **FastAPI REST API**,
 
 ---
 
-## 🚀 Live Demo
+##  Live Demo
 
-### 🎬 Frontend
+###  Frontend
 
 [Open CineMatch Movie Recommendation Website](https://goudalija44-cloud.github.io/movie-recommendation-system-using-fastapi/)
 
-### 🔗 FastAPI API
+###  FastAPI API
 
 [Open FastAPI API](https://movie-recommendation-api-2671.onrender.com)
 
-### 📚 Swagger API Documentation
+###  Swagger API Documentation
 
 [Open Swagger Documentation](https://movie-recommendation-api-2671.onrender.com/docs)
 
-### ❤️ API Health Check
+###  API Health Check
 
 [Check API Health](https://movie-recommendation-api-2671.onrender.com/health?utm_source=chatgpt.com)
 
-### 💻 GitHub Repository
+###  GitHub Repository
 
 [GitHub Repository](https://github.com/goudalija44-cloud/movie-recommendation-system-using-fastapi?utm_source=chatgpt.com)
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Movie recommendation systems are widely used by platforms such as Netflix, Amazon Prime Video, and other streaming services.
 
@@ -52,7 +52,7 @@ the system returns movies with similar content, such as:
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 * Build a content-based movie recommendation system.
 * Perform text-based feature engineering.
@@ -67,7 +67,7 @@ the system returns movies with similar content, such as:
 
 ---
 
-## 🧠 Machine Learning Approach
+##  Machine Learning Approach
 
 This project uses **content-based filtering**.
 
@@ -87,7 +87,7 @@ These features are combined into a single `tags` field.
 
 ---
 
-## 🔄 Machine Learning Workflow
+##  Machine Learning Workflow
 
 ```text
 TMDB Movie Dataset
@@ -117,7 +117,7 @@ HTML + CSS + JavaScript Frontend
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 The project uses the **TMDB 5000 Movie Dataset**.
 
@@ -140,7 +140,7 @@ After processing, the recommendation system contains approximately **4,803 movie
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 ### Machine Learning
 
@@ -181,7 +181,7 @@ After processing, the recommendation system contains approximately **4,803 movie
 
 ---
 
-## 🤖 Recommendation Algorithm
+##  Recommendation Algorithm
 
 ### 1. TF-IDF
 
@@ -211,7 +211,7 @@ The five movies with the highest similarity scores are returned as recommendatio
 
 ---
 
-# 🌐 FastAPI Backend
+#  FastAPI Backend
 
 The machine learning recommendation system is exposed through a REST API using FastAPI.
 
@@ -227,7 +227,7 @@ The machine learning recommendation system is exposed through a REST API using F
 
 ---
 
-## 🔍 Example API Request
+##  Example API Request
 
 ### Endpoint
 
@@ -295,7 +295,7 @@ POST /recommend
 
 ---
 
-# 🎨 Frontend
+#  Frontend
 
 The project includes a simple responsive frontend built using:
 
@@ -325,7 +325,7 @@ Movie recommendation cards displayed
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 movie-recommendation-system-using-fastapi/
@@ -343,7 +343,7 @@ movie-recommendation-system-using-fastapi/
 
 ---
 
-# 💾 Saved Machine Learning Components
+#  Saved Machine Learning Components
 
 The trained recommendation components are saved using Joblib.
 
@@ -363,7 +363,7 @@ These files allow the FastAPI application to load the already-trained components
 
 ---
 
-# 🖥️ Run the Project Locally
+#  Run the Project Locally
 
 ## 1. Clone the repository
 
@@ -411,7 +411,7 @@ Swagger UI allows you to test the API directly from the browser.
 
 ---
 
-# 🌐 Run the Frontend Locally
+#  Run the Frontend Locally
 
 Open another terminal in the project folder and run:
 
@@ -429,7 +429,7 @@ The frontend sends requests to the deployed FastAPI backend.
 
 ---
 
-# 🧪 API Testing
+#  API Testing
 
 The project includes `test_api.py` for testing the recommendation endpoint.
 
@@ -452,7 +452,7 @@ Response:
 
 ---
 
-# ☁️ Deployment
+#  Deployment
 
 The FastAPI backend is deployed using Render.
 
@@ -476,7 +476,7 @@ uvicorn app:app --host 0.0.0.0 --port $PORT
 
 ---
 
-# 🔐 API Keys
+#  API Keys
 
 This project **does not require an API key**.
 
@@ -490,24 +490,24 @@ No external movie API is called during recommendation.
 
 ---
 
-# ✨ Key Features
+#  Key Features
 
-* 🎬 Content-based movie recommendations
-* 🧠 TF-IDF text vectorization
-* 📐 Cosine similarity
-* 🔎 Case-insensitive movie search
-* ⭐ Top 5 recommendations
-* 🌐 FastAPI REST API
-* 📋 Pydantic request validation
-* 📚 Swagger API documentation
-* 🎨 HTML/CSS/JavaScript frontend
-* 🔗 Frontend and backend integration
-* ☁️ Render deployment
-* ❤️ API health monitoring
+*  Content-based movie recommendations
+*  TF-IDF text vectorization
+*  Cosine similarity
+*  Case-insensitive movie search
+*  Top 5 recommendations
+*  FastAPI REST API
+*  Pydantic request validation
+*  Swagger API documentation
+*  HTML/CSS/JavaScript frontend
+*  Frontend and backend integration
+*  Render deployment
+*  API health monitoring
 
 ---
 
-# 📚 What I Learned
+#  What I Learned
 
 Through this project, I learned how to:
 
@@ -528,7 +528,7 @@ Through this project, I learned how to:
 
 ---
 
-# 🔮 Future Improvements
+#  Future Improvements
 
 Possible future improvements include:
 
@@ -545,13 +545,13 @@ Possible future improvements include:
 
 ---
 
-# 📜 License
+#  License
 
 This project is created for educational and portfolio purposes.
 
 ---
 
-## 👤 Project
+##  Project
 
 **CineMatch — Movie Recommendation System**
 
